@@ -16,7 +16,7 @@ This is how a basic PR should look like
 - Fixes #issue no:
 -  A brief explanation on how does the PR solve the issue
 
-## Essential Checklist
+## Essential Checklist2222
 <!-- Please tick the relevant boxes by putting an "x" in them. -->
 - [x] How doe sthe PR solves the issue
 - [x] The PR follows the [style guide](if any).
